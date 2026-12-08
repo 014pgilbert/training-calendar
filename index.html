@@ -175,7 +175,7 @@
       <div class="tags" id="dTags"></div>
       <p id="dWhen"></p>
       <p class="local" id="dLocal"></p>
-      <a class="cta" id="dCta" target="_blank" rel="noopener">Register on Calendly</a>
+      <a class="cta" id="dCta" target="_blank" rel="noopener">Register For This Session</a>
       <div class="note" id="dNote"></div>
     </div>
   </div>
@@ -357,8 +357,8 @@ function openDlg(s,btn){
     cta.textContent={past:'This session has already taken place',full:'This session is full',closed:'Registration has closed'}[st];
     $('dNote').textContent=st==='full'?'Seats sometimes open up. Check back, and this will turn active again.':st==='closed'?'Sign-up closes shortly before the session starts.':'';
   }
-  else if(s.url){cta.href=s.url;cta.className='cta';cta.textContent='Register on Calendly';$('dNote').textContent='';}
-  else{cta.removeAttribute('href');cta.className='cta off';cta.textContent='Register on Calendly';$('dNote').textContent='Preview: the live Calendly link is added in the next phase.';}
+  else if(s.url){cta.href=s.url;cta.className='cta';cta.textContent='Register For This Session';$('dNote').textContent='';}
+  else{cta.removeAttribute('href');cta.className='cta off';cta.textContent='Register For This Session';$('dNote').textContent='Preview: the live Calendly link is added in the next phase.';}
   $('scrim').classList.add('open');$('close').focus();
 }
 function closeDlg(){$('scrim').classList.remove('open');if(lastFocus)lastFocus.focus();}
