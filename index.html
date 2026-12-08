@@ -243,7 +243,7 @@ const DAYSETS={'tue-thu':[2,3,4],'mon-fri':[1,2,3,4,5],'month':[0,1,2,3,4,5,6]};
 const DOWNAME=['Sun','Mon','Tues','Wed','Thurs','Fri','Sat'];
 const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const qs=new URLSearchParams(location.search);
-const state={all:[],filter:'all',days:DAYSETS[qs.get('days')]?qs.get('days'):'tue-thu',y:0,m:0};
+const state={all:[],filter:['sales','service'].includes(qs.get('dept'))?qs.get('dept'):'all',days:DAYSETS[qs.get('days')]?qs.get('days'):'tue-thu',y:0,m:0};
 if(qs.get('controls')!=='1') document.getElementById('devBar').style.display='none'; /* layout switcher shows only with ?controls=1 */
 const $=id=>document.getElementById(id);
 
