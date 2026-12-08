@@ -146,8 +146,8 @@
     <div class="legend" aria-label="Legend">
       <span><i class="sw sales"></i>Sales</span>
       <span><i class="sw service"></i>Service</span>
-      <span><i class="sw mgr"></i>Outlined + MGR = Managers only</span>
-      <span><i class="sw gray"></i>Gray = full, closed or past</span>
+      <span><i class="sw mgr"></i>Outlined + MGR = Managers Only</span>
+      <span><i class="sw gray"></i>Gray = Full, Closed, or Past</span>
     </div>
   </div>
 
@@ -344,7 +344,7 @@ function openDlg(s,btn){
   const d=startDate(s);
   $('dlg').className='dlg '+s.dept;
   $('dTitle').textContent=s.title;
-  $('dTags').innerHTML=`<span class="tag ${s.dept}">${s.dept==='sales'?'Sales':'Service'}</span><span class="tag">${s.audience==='mgr'?'Managers only':(s.dept==='sales'?'Producers & Managers':'Advisors & Managers')}</span>`;
+  $('dTags').innerHTML=`<span class="tag ${s.dept}">${s.dept==='sales'?'Sales':'Service'}</span><span class="tag">${s.audience==='mgr'?'Managers Only':(s.dept==='sales'?'Producers & Managers':'Advisors & Managers')}</span>`;
   $('dWhen').textContent=`${d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',timeZone:'America/Phoenix'})} · ${timeLabel(s.start)} Arizona time`;
   const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
   const mine=d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZoneName:'short'});
